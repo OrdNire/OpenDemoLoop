@@ -31,3 +31,7 @@ htmlcov/
 
 # Project specific
 .open-demo-loop/
+
+.claude
+
+full_test/
